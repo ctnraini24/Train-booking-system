@@ -1,0 +1,34 @@
+------------------------------------------------------------
+THANK YOU FOR USING A7XPRESS CITYLINE. HAVE A SAFE JOURNEY!
+------------------------------------------------------------
+
+Name: Siti
+Ic Number: 020524142330
+Phone Number: 0144445685
+Destination: Ipoh
+Type of ticket: Normal
+Type of coach: Platinum
+------------------------------------------------------------
+------------------------------------------------------------
+THANK YOU FOR USING A7XPRESS CITYLINE. HAVE A SAFE JOURNEY!
+------------------------------------------------------------
+
+Name: Rit
+Ic Number: 030556325668
+Phone Number: 0153624789
+Destination: Alor Setar
+Type of ticket: Student
+Type of coach: Gold
+------------------------------------------------------------
+
+Number of pax: 2
+
+
+Number of Student Tickets: 1
+Number of Senior Citizen Tickets: 0
+Number of Child Tickets: 0
+
+Total Price: RM 92.86
+
+
+Please show this ticket to the counter when arrived at A7XPRESS CITYLINE central.Remember to bring your ic or student card for confirmation
